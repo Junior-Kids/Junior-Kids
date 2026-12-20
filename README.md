@@ -40,7 +40,7 @@ class Me:
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,bash,linux,git,github,docker,vscode,vim,androidstudio,regex&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,bash,linux,git,github,docker,vim,androidstudio,regex&theme=dark" />
 </p>
 
 ---
