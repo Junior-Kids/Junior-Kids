@@ -22,7 +22,7 @@ class Me:
         self.name = "Junior-Kids"
         self.role = "Cybersecurity Enthusiast / Software Researcher"
         self.focus = ["Blue Team Tooling", "OSINT", "Reverse Engineering"]
-        self.currently_building = "ShadowStatic — offline static malware analyzer"
+        self.currently_building = "ShadowStatic, DARK AI, Scraping, mrcrawl"
 
     def say_hi(self):
         print("Stay curious. Think critically. Keep building.")
